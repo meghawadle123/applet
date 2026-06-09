@@ -1,0 +1,306 @@
+.navbar {
+  width: 1066px;
+  height: 80px;
+
+  margin: 40px auto 0;
+
+  padding-left: 30px;
+  padding-right: 30px;
+
+  border-radius: 45px;
+
+  background: #ffffff33;
+
+  box-shadow: 0 0 6px 0 #5e3bdb;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 100px;
+
+  backdrop-filter: blur(12px);
+}
+
+.hero {
+  min-height: 100vh;
+  padding-top: 120px;
+
+  background-image: url("/assets/images/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 1102px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Welcome To Applet */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 20px;
+
+  background: #ECE7FF;
+  border-radius: 50px;
+
+  color: #481BC6;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 14px;
+  letter-spacing: 0.7px;
+
+  margin: 0;
+}
+
+/* Empowering Businesses */
+.hero-title {
+  max-width: 1102px;
+  margin: 0;
+
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 500;
+  font-size: 80px;
+  line-height: 83px;
+  letter-spacing: -0.96px;
+  text-align: center;
+
+  color: #111111;
+}
+
+.hero-title span {
+  display: block;
+  color: #6A4DFF;
+}
+
+/* Description */
+.hero-desc {
+  max-width: 700px;
+
+  text-align: center;
+
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+
+  color: #666666;
+
+  margin: 0;
+}
+
+.hero-desc {
+  width: 672px;
+  height: 58.595px;
+  max-width: 672px;
+  padding-bottom: 0.6px;
+  opacity: 1;
+}
+
+.btn-group {
+  width: 409.45px;
+  height: 54px;
+
+  display: flex;
+  gap: 16px;
+
+  opacity: 1;
+}
+
+.start-btn {
+  width: 205.75px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border-radius: 8px;
+
+  background: #5E3BDB;
+
+  padding-top: 16px;
+  padding-right: 32px;
+  padding-bottom: 16px;
+  padding-left: 32px;
+
+  opacity: 1;
+
+  border: none;
+
+  /* TEXT STYLES (from Figma) */
+  font-family: Inter;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 14px;
+  letter-spacing: 0.7px;
+
+  color: #FFFFFF;
+}
+
+//watch button 
+.watch-btn {
+  width: 187.7px;
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border-radius: 8px;
+
+  padding-top: 16px;
+  padding-right: 32px;
+  padding-bottom: 16px;
+  padding-left: 32px;
+
+  border-width: 1px;
+  border-style: solid;
+  border-color: #5E3BDB33;
+
+  background: #F5F2FF;
+
+  opacity: 1;
+
+  cursor: pointer;
+}
+//icon
+
+.watch-btn .icon {
+  width: 20px;
+  height: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #5E3BDB;
+
+  font-size: 14px;
+
+  opacity: 1;
+}
+
+//text-style
+.watch-btn .text {
+  width: 93.7px;
+  height: 14px;
+
+  font-family: Inter;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 14px;
+  letter-spacing: 0.7px;
+
+  text-align: center;
+  vertical-align: middle;
+
+  color: #5E3BDB;
+
+  opacity: 1;
+}
+
+
+//responsive
+@media (max-width: 1200px) {
+  .hero-title {
+    font-size: 64px;
+    line-height: 72px;
+  }
+
+  .hero-desc {
+    width: 90%;
+  }
+}
+
+@media (max-width: 992px) {
+  .navbar {
+    width: 90%;
+    gap: 40px;
+  }
+
+  .hero-title {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  .btn-group {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 100px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+    line-height: 46px;
+  }
+
+  .hero-desc {
+    font-size: 16px;
+    line-height: 26px;
+    width: 90%;
+  }
+
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+
+  .start-btn,
+  .watch-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 8px 14px;
+  }
+
+  .hero-desc {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .navbar {
+    width: 95%;
+  }
+}
+

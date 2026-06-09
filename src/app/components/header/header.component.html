@@ -1,0 +1,43 @@
+<header>
+  <nav class="navbar">
+
+    <div class="logo">
+      <img src="assets/images/logo.png" alt="Logo">
+    </div>
+
+     <div class="menu-toggle" (click)="toggleMenu()">
+      ☰
+    </div>
+    
+
+      <ul class="nav-links" [class.active]="menuOpen">
+
+  <li routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">
+    <a routerLink="/">Home</a>
+  </li>
+
+  <li routerLinkActive="active">
+    <a routerLink="/about">About Us</a>
+  </li>
+
+  <li routerLinkActive="active">
+    <a routerLink="/services">Services</a>
+  </li>
+
+  <li routerLinkActive="active">
+    <a routerLink="/blog">Blog</a>
+  </li>
+
+  <li routerLinkActive="active">
+    <a routerLink="/contact">Contact</a>
+  </li>
+
+</ul>
+
+
+    <a class="talk-btn" routerLink="/contact">
+    Let's Talk →
+   </a>
+
+  </nav>
+</header>
